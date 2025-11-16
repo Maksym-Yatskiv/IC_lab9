@@ -1,0 +1,16 @@
+D:\knu\3 course\1 semester\ІС\lab9\MVP\bin\Debug\net9.0-windows\MVP.exe
+D:\knu\3 course\1 semester\ІС\lab9\MVP\bin\Debug\net9.0-windows\MVP.deps.json
+D:\knu\3 course\1 semester\ІС\lab9\MVP\bin\Debug\net9.0-windows\MVP.runtimeconfig.json
+D:\knu\3 course\1 semester\ІС\lab9\MVP\bin\Debug\net9.0-windows\MVP.dll
+D:\knu\3 course\1 semester\ІС\lab9\MVP\bin\Debug\net9.0-windows\MVP.pdb
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.Form1.resources
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.csproj.GenerateResource.cache
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.GeneratedMSBuildEditorConfig.editorconfig
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.AssemblyInfoInputs.cache
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.AssemblyInfo.cs
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.csproj.CoreCompileInputs.cache
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.dll
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\refint\MVP.dll
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.pdb
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\MVP.genruntimeconfig.cache
+D:\knu\3 course\1 semester\ІС\lab9\MVP\obj\Debug\net9.0-windows\ref\MVP.dll

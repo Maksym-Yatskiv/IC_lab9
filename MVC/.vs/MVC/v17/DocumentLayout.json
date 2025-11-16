@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|d:\\knu\\3 course\\1 semester\\\u0456\u0441\\lab9\\mvc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|d:\\knu\\3 course\\1 semester\\\u0456\u0441\\lab9\\mvc\\productcostmodelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|solutionrelative:productcostmodelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|d:\\knu\\3 course\\1 semester\\\u0456\u0441\\lab9\\mvc\\productcostmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|solutionrelative:productcostmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|d:\\knu\\3 course\\1 semester\\\u0456\u0441\\lab9\\mvc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7883B77-4A94-4942-8840-7F614B04193B}|MVC.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:57:08.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCostModelController.cs",
+              "DocumentMoniker": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\ProductCostModelController.cs",
+              "RelativeDocumentMoniker": "ProductCostModelController.cs",
+              "ToolTip": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\ProductCostModelController.cs",
+              "RelativeToolTip": "ProductCostModelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:50:30.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductCostModel.cs",
+              "DocumentMoniker": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\ProductCostModel.cs",
+              "RelativeDocumentMoniker": "ProductCostModel.cs",
+              "ToolTip": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\ProductCostModel.cs",
+              "RelativeToolTip": "ProductCostModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:49:28.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\knu\\3 course\\1 semester\\\u0406\u0421\\lab9\\MVC\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T12:46:41.739Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
